@@ -7,7 +7,17 @@ namespace helloWorld
     {
         static void Main(string[] args)
         {
+            int number = 5;
+
             Console.WriteLine("Hello World!");
+            Console.WriteLine("The number is " + number);
+
+            for (int i = 0; i < 3; i++)
+            {
+                number++;
+                Console.WriteLine("The Number is now " + number);
+            }
+
         }
     }
 }
